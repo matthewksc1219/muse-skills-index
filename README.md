@@ -1,16 +1,16 @@
 # Muse Skills 總索引 Muse Skills Index
 
-呢度按分類列出我哋維護嘅 AI 助手 Skills，每個 Skill 一個 GitHub 倉庫，免費、開源（MIT）、任何人可用。第一批已公開／即將公開，其餘籌備中或待授權核實，唔會扮已公開。
+呢度按分類列出我哋維護嘅 AI 助手 Skills，每個 Skill 一個 GitHub 倉庫，免費、開源（MIT）、任何人可用。第一批已公開，其餘籌備中或待授權核實，唔會扮已公開。
 
 An index of AI-assistant skills we maintain — one GitHub repository per skill, free and open source (MIT). The first batch is published or being published; the rest are in preparation or pending licence verification.
 
 
 ## 網站／程式開發
 
-- [muse-skill-accessibility-review](https://github.com/matthewksc1219/muse-skill-accessibility-review) — 第一批（公開中／即將公開）
+- [muse-skill-accessibility-review](https://github.com/matthewksc1219/muse-skill-accessibility-review) — 第一批（已公開）
 - muse-skill-frontend-design — 籌備中（倉庫未公開，暫無連結）
-- [muse-skill-i18n-localization-sync](https://github.com/matthewksc1219/muse-skill-i18n-localization-sync) — 第一批（公開中／即將公開）
-- [muse-skill-pwa-offline](https://github.com/matthewksc1219/muse-skill-pwa-offline) — 第一批（公開中／即將公開）
+- [muse-skill-i18n-localization-sync](https://github.com/matthewksc1219/muse-skill-i18n-localization-sync) — 第一批（已公開）
+- [muse-skill-pwa-offline](https://github.com/matthewksc1219/muse-skill-pwa-offline) — 第一批（已公開）
 - muse-skill-web-performance-optimization — 籌備中（倉庫未公開，暫無連結）
 - muse-skill-brand-identity — 籌備中（倉庫未公開，暫無連結）
 - muse-skill-document-pdf-design — 籌備中（倉庫未公開，暫無連結）
@@ -27,8 +27,8 @@ An index of AI-assistant skills we maintain — one GitHub repository per skill,
 - muse-skill-character-consistency — 待授權核實（倉庫未公開，暫無連結）
 - muse-skill-christian-animation — 待授權核實（倉庫未公開，暫無連結）
 - muse-skill-cinematic-shot-prompting — 待授權核實（倉庫未公開，暫無連結）
-- [muse-skill-fact-check-workflow](https://github.com/matthewksc1219/muse-skill-fact-check-workflow) — 第一批（公開中／即將公開）
-- [muse-skill-ffmpeg-video-qc](https://github.com/matthewksc1219/muse-skill-ffmpeg-video-qc) — 第一批（公開中／即將公開）
+- [muse-skill-fact-check-workflow](https://github.com/matthewksc1219/muse-skill-fact-check-workflow) — 第一批（已公開）
+- [muse-skill-ffmpeg-video-qc](https://github.com/matthewksc1219/muse-skill-ffmpeg-video-qc) — 第一批（已公開）
 - muse-skill-multilingual-short-video-qc — 待授權核實（倉庫未公開，暫無連結）
 - muse-skill-muse-video — 待授權核實（倉庫未公開，暫無連結）
 - muse-skill-muse-video-prompt-skill — 待授權核實（倉庫未公開，暫無連結）
@@ -46,7 +46,7 @@ An index of AI-assistant skills we maintain — one GitHub repository per skill,
 - muse-skill-accessible-learning-materials — 籌備中（倉庫未公開，暫無連結）
 - muse-skill-bible-study-theologian — 待授權核實（倉庫未公開，暫無連結）
 - muse-skill-curriculum-assessment-design — 籌備中（倉庫未公開，暫無連結）
-- [muse-skill-zero-base-tutor](https://github.com/matthewksc1219/muse-skill-zero-base-tutor) — 第一批（公開中／即將公開）
+- [muse-skill-zero-base-tutor](https://github.com/matthewksc1219/muse-skill-zero-base-tutor) — 第一批（已公開）
 - muse-skill-ebook-publishing — 籌備中（倉庫未公開，暫無連結）
 
 ## 營運／行銷
@@ -62,14 +62,14 @@ An index of AI-assistant skills we maintain — one GitHub repository per skill,
 
 - muse-skill-data-visualization — 籌備中（倉庫未公開，暫無連結）
 - muse-skill-hk-mainland-ai-compliance — 籌備中（倉庫未公開，暫無連結）
-- [muse-skill-hk-open-data-query](https://github.com/matthewksc1219/muse-skill-hk-open-data-query) — 第一批（公開中／即將公開）
-- [muse-skill-spreadsheet-data-analysis](https://github.com/matthewksc1219/muse-skill-spreadsheet-data-analysis) — 第一批（公開中／即將公開）
+- [muse-skill-hk-open-data-query](https://github.com/matthewksc1219/muse-skill-hk-open-data-query) — 第一批（已公開）
+- [muse-skill-spreadsheet-data-analysis](https://github.com/matthewksc1219/muse-skill-spreadsheet-data-analysis) — 第一批（已公開）
 - muse-skill-stock-research-risk — 籌備中（倉庫未公開，暫無連結）
 
 ## 安全
 
-- [muse-skill-owasp-security-audit](https://github.com/matthewksc1219/muse-skill-owasp-security-audit) — 第一批（公開中／即將公開）
-- [muse-skill-skill-verification-gate](https://github.com/matthewksc1219/muse-skill-skill-verification-gate) — 第一批（公開中／即將公開）
+- [muse-skill-owasp-security-audit](https://github.com/matthewksc1219/muse-skill-owasp-security-audit) — 第一批（已公開）
+- [muse-skill-skill-verification-gate](https://github.com/matthewksc1219/muse-skill-skill-verification-gate) — 第一批（已公開）
 
 ## 自動上載標準 Auto-upload standard
 
