@@ -1,8 +1,8 @@
 # Muse Skills 總索引 Muse Skills Index
 
-呢度按分類列出我哋維護嘅 AI 助手 Skills，每個 Skill 一個 GitHub 倉庫，免費、開源（MIT）、任何人可用。第一批已公開，第二批公開中；第三方原作唔轉載，索引連結原作者倉庫（核實到先連）；其餘籌備中或待授權核實，唔會扮已公開。
+呢度按分類列出我哋維護嘅 AI 助手 Skills，每個 Skill 一個 GitHub 倉庫，免費、開源（MIT）、任何人可用。第一至第三批、重寫原創版同新增 Skills 已公開；第三方原作唔轉載，索引連結原作者倉庫（核實到先連）；其餘籌備中或待授權核實，唔會扮已公開。
 
-An index of AI-assistant skills we maintain — one GitHub repository per skill, free and open source (MIT). The first batch is published and the second is being published. Third-party originals are not re-hosted; this index links to the original authors' repositories where verified. The rest are in preparation or pending licence verification.
+An index of AI-assistant skills we maintain — one GitHub repository per skill, free and open source (MIT). The first and second batches are published and the third is being published. Third-party originals are not re-hosted; this index links to the original authors' repositories where verified. The rest are in preparation or pending licence verification.
 
 
 ## 網站／程式開發
@@ -12,13 +12,14 @@ An index of AI-assistant skills we maintain — one GitHub repository per skill,
 - [muse-skill-i18n-localization-sync](https://github.com/matthewksc1219/muse-skill-i18n-localization-sync) — 第一批（已公開）
 - [muse-skill-pwa-offline](https://github.com/matthewksc1219/muse-skill-pwa-offline) — 第一批（已公開）
 - [muse-skill-web-performance-optimization](https://github.com/matthewksc1219/muse-skill-web-performance-optimization) — 第二批（已公開）
-- muse-skill-brand-identity — 籌備中（倉庫未公開，暫無連結）
+- [muse-skill-brand-identity](https://github.com/matthewksc1219/muse-skill-brand-identity) — 第三批（已公開）
 - [muse-skill-document-pdf-design](https://github.com/matthewksc1219/muse-skill-document-pdf-design) — 第二批（已公開）
-- seo-audit — 待授權核實，唔公開（疑第三方原作，來源核實中，暫無連結）
+- [muse-skill-seo-audit](https://github.com/matthewksc1219/muse-skill-seo-audit) — 重寫原創版（已公開），概念致謝 coreyhaines31/marketingskills（MIT），內容自行撰寫唔轉載原文
 - webapp-testing — 第三方原作，唔轉載：原作者 Anthropic（Apache-2.0），[原倉庫檔案](https://github.com/anthropics/skills/blob/HEAD/skills/webapp-testing/SKILL.md)
 - muse-skill-hk-public-live-data-webapp — 待授權核實（倉庫未公開，暫無連結）
 - muse-skill-sen-learning-webapp — 待授權核實（倉庫未公開，暫無連結）
 - muse-skill-automated-product-batch-delivery — 待授權核實（倉庫未公開，暫無連結）
+- [muse-skill-game-design-playtesting](https://github.com/matthewksc1219/muse-skill-game-design-playtesting) — 新增（已公開）
 
 ## 媒體／影片
 
@@ -47,29 +48,34 @@ An index of AI-assistant skills we maintain — one GitHub repository per skill,
 - bible-study-theologian — 待授權核實，唔公開（作者 aaron-deyoung，原倉庫待核實，暫無連結）
 - [muse-skill-curriculum-assessment-design](https://github.com/matthewksc1219/muse-skill-curriculum-assessment-design) — 第二批（已公開）
 - [muse-skill-zero-base-tutor](https://github.com/matthewksc1219/muse-skill-zero-base-tutor) — 第一批（已公開）
-- muse-skill-ebook-publishing — 籌備中（倉庫未公開，暫無連結）
+- [muse-skill-ebook-publishing](https://github.com/matthewksc1219/muse-skill-ebook-publishing) — 第三批（已公開）
 
 ## 營運／行銷
 
 - [muse-skill-analytics-measurement](https://github.com/matthewksc1219/muse-skill-analytics-measurement) — 第二批（已公開）
-- muse-skill-competitor-profiling — 籌備中（倉庫未公開，暫無連結）
-- muse-skill-content-strategy — 籌備中（倉庫未公開，暫無連結）
-- muse-skill-copywriting — 籌備中（倉庫未公開，暫無連結）
-- muse-skill-customer-research — 籌備中（倉庫未公開，暫無連結）
-- social-media-content — 待授權核實，唔公開（疑第三方原作，來源核實中，暫無連結）
+- [muse-skill-competitor-profiling](https://github.com/matthewksc1219/muse-skill-competitor-profiling) — 第三批（已公開）
+- [muse-skill-content-strategy](https://github.com/matthewksc1219/muse-skill-content-strategy) — 第三批（已公開）
+- [muse-skill-copywriting](https://github.com/matthewksc1219/muse-skill-copywriting) — 第三批（已公開）
+- [muse-skill-customer-research](https://github.com/matthewksc1219/muse-skill-customer-research) — 第三批（已公開）
+- [muse-skill-social-media-content](https://github.com/matthewksc1219/muse-skill-social-media-content) — 重寫原創版（已公開），概念致謝 coreyhaines31/marketingskills（MIT），內容自行撰寫唔轉載原文
 
 ## 研究／數據
 
 - [muse-skill-data-visualization](https://github.com/matthewksc1219/muse-skill-data-visualization) — 第二批（已公開）
-- muse-skill-hk-mainland-ai-compliance — 籌備中（倉庫未公開，暫無連結）
+- [muse-skill-hk-mainland-ai-compliance](https://github.com/matthewksc1219/muse-skill-hk-mainland-ai-compliance) — 第三批（已公開）
 - [muse-skill-hk-open-data-query](https://github.com/matthewksc1219/muse-skill-hk-open-data-query) — 第一批（已公開）
 - [muse-skill-spreadsheet-data-analysis](https://github.com/matthewksc1219/muse-skill-spreadsheet-data-analysis) — 第一批（已公開）
-- muse-skill-stock-research-risk — 籌備中（倉庫未公開，暫無連結）
+- [muse-skill-stock-research-risk](https://github.com/matthewksc1219/muse-skill-stock-research-risk) — 第三批（已公開）
 
 ## 安全
 
 - [muse-skill-owasp-security-audit](https://github.com/matthewksc1219/muse-skill-owasp-security-audit) — 第一批（已公開）
 - [muse-skill-skill-verification-gate](https://github.com/matthewksc1219/muse-skill-skill-verification-gate) — 第一批（已公開）
+- [muse-skill-data-privacy-ip-protection](https://github.com/matthewksc1219/muse-skill-data-privacy-ip-protection) — 新增（已公開）
+
+## 知識／方法
+
+- [muse-skill-work-method-distillation](https://github.com/matthewksc1219/muse-skill-work-method-distillation) — 新增（已公開）
 
 ## 自動上載標準 Auto-upload standard
 
